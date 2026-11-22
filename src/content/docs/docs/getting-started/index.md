@@ -23,7 +23,7 @@ on-TV UI, the built-in web admin, or a phone on the same network.
 
 ## Requirements
 
-- **Performer:** any device that runs Kodi 21+ (Omega) — Android TV boxes,
+- **Performer:** any device that runs Kodi 19+ (Matrix or newer) — Android TV boxes,
   Windows/Linux PCs, Raspberry Pi, LibreELEC.
 - **Conductor:** Node.js 20+ or Docker. One container, no database, no
   external services.

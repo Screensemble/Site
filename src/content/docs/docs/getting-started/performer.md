@@ -4,7 +4,7 @@ description: Install the Screensemble Kodi addon on a display device.
 ---
 
 The performer is a Kodi addon (`script.screensemble`). Any device running
-Kodi 21+ (Omega) works — Android TV boxes, PCs, Raspberry Pi.
+Kodi 19+ (Matrix or newer) works — Android TV boxes, PCs, Raspberry Pi.
 
 ## Install the repository addon
 
