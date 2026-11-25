@@ -32,3 +32,20 @@ Kodi cannot intercept Android TV's **Home** button — no app can. For a
 display the public can reach, combine the screen lock with Android's
 **app pinning** (Settings → Security → App pinning): pinned apps need the
 device lock credential to leave, which covers the exit paths Kodi can't.
+
+### The boot flash
+
+Kodi loads its Home screen *before* service addons start, so a cold boot
+shows Estuary Home for roughly a second between the Kodi splash and the
+Screensemble splash. The addon can't suppress it — there is no supported
+way for a service addon to own the screen earlier. On dedicated boxes,
+keep the flash short and rare:
+
+- Faster storage/CPU shortens it directly (it's Home's render time).
+- A lighter skin loads Home faster than the default.
+- Prefer the addon's **display hours** over powering the box down — a
+  display that sleeps overnight instead of rebooting never shows the
+  flash at all.
+
+Once the Screensemble splash is up, the presentation owns the screen
+until the box restarts.
